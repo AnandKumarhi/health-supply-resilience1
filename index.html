@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthSupply Resilience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>HealthSupply Resilience</h1>
+      <p>Simple dashboard for tracking essential medical supplies.</p>
+    </div>
+    <span class="badge">Prototype</span>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card"><span>Total Items</span><strong id="total">0</strong></div>
+      <div class="card"><span>Low Stock</span><strong id="low">0</strong></div>
+      <div class="card"><span>Critical</span><strong id="critical">0</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Supply Inventory</h2>
+        <button id="simulate">Simulate Daily Demand</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Supply</th><th>Available</th><th>Daily Need</th><th>Days Left</th><th>Status</th></tr>
+          </thead>
+          <tbody id="inventory"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Resilience Alerts</h2>
+      <div id="alerts" class="alerts"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Prototype for Smart Health & Supply Chain Resilience</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
